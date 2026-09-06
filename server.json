@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.KuudoAI/amazon-agent-atlas-mcp",
+  "title": "Amazon knowledge retrieval MCP server (Amazon Agent Atlas)",
+  "description": "MCP retrieval server for indexed Amazon Ads, Seller Central, and Vendor Central knowledge.",
+  "websiteUrl": "https://www.kuudo.com/features/agent-atlas/",
+  "repository": {
+    "url": "https://github.com/KuudoAI/amazon-agent-atlas-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://{AGENT_ATLAS_HOST}/mcp",
+      "variables": {
+        "AGENT_ATLAS_HOST": {
+          "description": "Hostname of your Amazon Agent Atlas deployment.",
+          "isRequired": true,
+          "placeholder": "agent-atlas.example.com"
+        }
+      },
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer {AUTH_TOKEN}",
+          "description": "Kuudo API key or deployment bearer token.",
+          "variables": {
+            "AUTH_TOKEN": {
+              "description": "Kuudo API key or deployment bearer token.",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
