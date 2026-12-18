@@ -1,7 +1,9 @@
 {
   "registryName": "io.github.KuudoAI/amazon-agent-atlas-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "featureUrl": "https://www.kuudo.com/features/agent-atlas/",
+  "managedEndpoint": "https://atlas.kuudo.com/mcp",
+  "managedSetup": "https://www.kuudo.com/docs/managed-mcp/atlas/",
   "connectUrl": "https://<your-host>/mcp",
   "operationCount": 4,
   "toolCount": 4,

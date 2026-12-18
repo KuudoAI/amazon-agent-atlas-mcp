@@ -8,7 +8,19 @@ Product page: https://www.kuudo.com/features/agent-atlas/ · Docs: https://www.k
 
 ## Connect
 
-Kuudo runs in your own cloud. The Community plan deploys one instance of each Amazon MCP server into your account, and your client connects to that deployment:
+### Managed MCP
+
+Add `https://atlas.kuudo.com/mcp` as a remote HTTP server in your AI client. Approve Kuudo sign-in in the browser and choose the intended organization.
+Ask for a source and verify the cited passage. Atlas retrieves knowledge without access to live Amazon accounts.
+
+[Connection steps](https://www.kuudo.com/docs/managed-mcp/atlas/) · [Choose a workflow](https://www.kuudo.com/agents.md)
+
+
+Community uses [Managed MCP](https://www.kuudo.com/docs/managed-mcp/). Pro supports Managed MCP or Private Cloud.
+
+### Private Cloud
+
+Use the connection details from your Kuudo dashboard.
 
 ```json
 {
@@ -72,24 +84,33 @@ Each tool carries the argument schema the live server publishes, so a client can
 </details>
 
 ## Set up your client
-- [Quick Start: Activepieces MCP](https://www.kuudo.com/docs/quick-start/activepieces/)
-- [Quick Start: Google Antigravity](https://www.kuudo.com/docs/quick-start/antigravity/)
-- [Quick Start: ChatGPT Skills](https://www.kuudo.com/docs/quick-start/chatgpt-skills/)
-- [Quick Start: ChatGPT](https://www.kuudo.com/docs/quick-start/chatgpt/)
-- [Quick Start: Claude](https://www.kuudo.com/docs/quick-start/claude-ai/)
-- [Quick Start: Claude Skills](https://www.kuudo.com/docs/quick-start/claude-app-skills/)
-- [Quick Start: Claude Code MCP](https://www.kuudo.com/docs/quick-start/claude-code-mcp/)
-- [Quick Start: Claude Cowork for Amazon Workflows](https://www.kuudo.com/docs/quick-start/claude-cowork-amazon/)
-- [Quick Start: Claude Code Skills](https://www.kuudo.com/docs/quick-start/claude-skills/)
-- [Quick Start: Codex Skills](https://www.kuudo.com/docs/quick-start/codex-skills/)
-- [Quick Start: Codex](https://www.kuudo.com/docs/quick-start/codex/)
-- [Quick Start: Hermes MCP](https://www.kuudo.com/docs/quick-start/hermes/)
-- [Quick Start: Lovable](https://www.kuudo.com/docs/quick-start/lovable/)
-- [Quick Start: n8n MCP](https://www.kuudo.com/docs/quick-start/n8n/)
-- [Quick Start: NanoClaw MCP](https://www.kuudo.com/docs/quick-start/nanoclaw/)
-- [Quick Start: OpenAI API](https://www.kuudo.com/docs/quick-start/openai-api/)
-- [Quick Start: OpenClaw MCP](https://www.kuudo.com/docs/quick-start/openclaw/)
-- [Quick Start: Perplexity MCP](https://www.kuudo.com/docs/quick-start/perplexity/)
+- [Activepieces Run Agent: Connect a Private MCP Server](https://www.kuudo.com/docs/quick-start/activepieces/)
+- [Google Antigravity MCP Setup for Amazon Accounts](https://www.kuudo.com/docs/quick-start/antigravity/)
+- [ChatGPT Skills: Create, Test and Share a Workflow](https://www.kuudo.com/docs/quick-start/chatgpt-skills/)
+- [Connect Your Amazon Accounts to ChatGPT](https://www.kuudo.com/docs/quick-start/chatgpt/)
+- [Connect Your Amazon Accounts to Claude](https://www.kuudo.com/docs/quick-start/claude-ai/)
+- [How to Use Claude Skills on the Web and Desktop](https://www.kuudo.com/docs/quick-start/claude-app-skills/)
+- [Claude Code MCP for Amazon Seller, Vendor and Ads](https://www.kuudo.com/docs/quick-start/claude-code-mcp/)
+- [Connect Claude Cowork to Amazon Ads and Seller Data](https://www.kuudo.com/docs/quick-start/claude-cowork-amazon/)
+- [Create and Install Claude Code Skills](https://www.kuudo.com/docs/quick-start/claude-skills/)
+- [Install Codex Skills for a Project or User](https://www.kuudo.com/docs/quick-start/codex-skills/)
+- [Codex MCP Setup for Amazon Data in the CLI and IDE](https://www.kuudo.com/docs/quick-start/codex/)
+- [Cursor MCP Setup for Amazon Tools in mcp.json](https://www.kuudo.com/docs/quick-start/cursor/)
+- [Grok Bot MCP Setup for Kuudo](https://www.kuudo.com/docs/quick-start/grok-bot/)
+- [Hermes Agent MCP Setup for a Private Server](https://www.kuudo.com/docs/quick-start/hermes/)
+- [How to Connect Amazon Ads to ChatGPT](https://www.kuudo.com/docs/quick-start/how-to-connect-amazon-ads-to-chatgpt/)
+- [How to Connect Amazon Ads to Claude](https://www.kuudo.com/docs/quick-start/how-to-connect-amazon-ads-to-claude/)
+- [How to Connect Amazon Seller Central to ChatGPT](https://www.kuudo.com/docs/quick-start/how-to-connect-amazon-seller-central-to-chatgpt/)
+- [How to Connect Amazon Seller Central to Claude](https://www.kuudo.com/docs/quick-start/how-to-connect-amazon-seller-central-to-claude/)
+- [How to Connect Amazon Vendor Central to ChatGPT](https://www.kuudo.com/docs/quick-start/how-to-connect-amazon-vendor-central-to-chatgpt/)
+- [How to Connect Amazon Vendor Central to Claude](https://www.kuudo.com/docs/quick-start/how-to-connect-amazon-vendor-central-to-claude/)
+- [Lovable MCP Setup for Amazon Data](https://www.kuudo.com/docs/quick-start/lovable/)
+- [Meta Muse MCP Setup for Kuudo](https://www.kuudo.com/docs/quick-start/meta-muse/)
+- [n8n MCP Client Tool Setup for Amazon Ads](https://www.kuudo.com/docs/quick-start/n8n/)
+- [Connect NanoClaw to a Private MCP Server](https://www.kuudo.com/docs/quick-start/nanoclaw/)
+- [Connect the OpenAI Responses API to Amazon MCP](https://www.kuudo.com/docs/quick-start/openai-api/)
+- [OpenClaw MCP Setup for a Private Amazon Server](https://www.kuudo.com/docs/quick-start/openclaw/)
+- [Connect Perplexity MCP to Amazon Accounts](https://www.kuudo.com/docs/quick-start/perplexity/)
 
 ## Reads, writes, approvals
 
