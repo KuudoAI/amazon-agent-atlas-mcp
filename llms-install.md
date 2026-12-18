@@ -1,10 +1,20 @@
 # Amazon Agent Atlas install notes for AI agents
 
-Amazon Agent Atlas runs in the operator's own Kuudo deployment. This repository is a registry facade: metadata plus a catalog-only stub. Do not run this repository as the production server; it lists tools and refuses calls.
+This repository lists the Amazon Agent Atlas tools for inspection. The local stub refuses calls. Use a live connection to execute operations.
 
-## Preferred setup: the operator's deployment
+## Connect
 
-Ask the operator for the deployment hostname and a Kuudo API key, then configure:
+### Managed MCP
+
+Add `https://atlas.kuudo.com/mcp` as a remote HTTP server in your AI client. Approve Kuudo sign-in in the browser and choose the intended organization.
+Ask for a source and verify the cited passage. Atlas retrieves knowledge without access to live Amazon accounts.
+
+[Connection steps](https://www.kuudo.com/docs/managed-mcp/atlas/) · [Choose a workflow](https://www.kuudo.com/agents.md)
+
+
+### Private Cloud
+
+Use the deployment hostname and credentials from the operator's secure client settings.
 
 ```json
 {
